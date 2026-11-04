@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CaritAssist · Aditya Srivatsa</title>
+  <meta name="description" content="A voice assistant that finds the right Caritas service and local office for people in Lower Franconia. Built at a hackathon for Caritas Würzburg.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:opsz,wght@9..40,200;9..40,300;9..40,400;9..40,500&family=DM+Mono:wght@300;400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>
+    // Hide the page until German text is applied, so English doesn't flash first (failsafe after 2 s).
+    try { var l = new URLSearchParams(location.search).get("lang") || localStorage.getItem("lang");
+      if (l === "de") { document.documentElement.classList.add("i18n-pending"); setTimeout(function () { document.documentElement.classList.remove("i18n-pending"); }, 2000); } } catch (e) {}
+  </script>
+</head>
+<body data-page="projects">
+
+<nav class="nav">
+  <div class="container">
+    <a href="index.html" class="brand"><span class="brand-mark">AS</span>Aditya Srivatsa</a>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="experience.html">Experience</a></li>
+      <li><a href="pitch.html">Pitch</a></li>
+      <li><a href="projects.html" class="active">Projects</a></li>
+      <li><a href="skills.html">Skills</a></li>
+      <li><a href="resume.html">Resume</a></li>
+    </ul>
+    <div class="lang-switch" role="group" aria-label="Language">
+      <button type="button" data-lang="en">EN</button><span>/</span><button type="button" data-lang="de">DE</button>
+    </div>
+  </div>
+</nav>
+
+<main>
+<section style="padding-top:72px">
+  <div class="container">
+    <a href="projects.html" class="chip" style="text-decoration:none; margin-bottom:40px">← All projects</a>
+    <article class="project" id="p-caritassist">
+      <div class="proj-head" style="margin-top:0">
+        <div style="display:flex; flex-wrap:wrap; gap:20px 28px; align-items:flex-start">
+          <img src="assets/logos/caritas.svg" alt="Caritas logo" width="92" height="120" style="flex:none; width:92px; height:auto; border-radius:6px">
+          <div style="flex:1 1 300px">
+            <div class="idx">07 / Conversational AI · Hackathon</div>
+            <h1>CaritAssist</h1>
+            <p class="sub">A voice assistant for <strong>Caritas Würzburg</strong>. You describe your problem in your own words, and it tells you which of 33 Caritas services fits, why, and which of 115 local offices to call, out loud and in about a second.</p>
+          </div>
+        </div>
+        <div class="links-row">
+          <a class="btn" href="https://github.com/Adigateway/InclusivAI_voiceassist" target="_blank" rel="noopener">View on GitHub</a>
+        </div>
+      </div>
+
+      <div class="glance">
+        <div><b>95%</b><span>correct service in 20 test situations</span></div>
+        <div><b>115 offices</b><span>scraped and cleaned, 9 districts</span></div>
+        <div><b>&lt; 1 s</b><span>until the voice answers</span></div>
+        <div><b>Team of 5</b><span>picked over the competing team</span></div>
+      </div>
+
+      <figure class="figure reveal">
+        <div class="frame diagram-scroll">
+          <svg class="diagram" viewBox="0 0 900 190" role="img" aria-label="Pipeline: listen, safety check, understand, look up, answer">
+            <g font-size="15">
+              <rect class="box" x="10" y="40" width="152" height="96" rx="10"/>
+              <text x="86" y="78" text-anchor="middle">Listen</text>
+              <text class="t3" x="86" y="102" text-anchor="middle" font-size="12">browser speech</text>
+              <text class="t3" x="86" y="118" text-anchor="middle" font-size="12">DE / EN</text>
+              <rect class="box" x="194" y="40" width="152" height="96" rx="10"/>
+              <text x="270" y="78" text-anchor="middle">Safety check</text>
+              <text class="t3" x="270" y="102" text-anchor="middle" font-size="12">crisis → 112 and</text>
+              <text class="t3" x="270" y="118" text-anchor="middle" font-size="12">TelefonSeelsorge</text>
+              <rect class="box-a" x="378" y="40" width="152" height="96" rx="10"/>
+              <text x="454" y="78" text-anchor="middle">Understand</text>
+              <text class="t3" x="454" y="102" text-anchor="middle" font-size="12">LLM picks 1 of 32</text>
+              <text class="t3" x="454" y="118" text-anchor="middle" font-size="12">or asks back</text>
+              <rect class="box" x="562" y="40" width="152" height="96" rx="10"/>
+              <text x="638" y="78" text-anchor="middle">Look up</text>
+              <text class="t3" x="638" y="102" text-anchor="middle" font-size="12">office in the</text>
+              <text class="t3" x="638" y="118" text-anchor="middle" font-size="12">user's district</text>
+              <rect class="box" x="746" y="40" width="144" height="96" rx="10"/>
+              <text x="818" y="78" text-anchor="middle">Answer</text>
+              <text class="t3" x="818" y="102" text-anchor="middle" font-size="12">text card +</text>
+              <text class="t3" x="818" y="118" text-anchor="middle" font-size="12">neural voice</text>
+            </g>
+            <g class="wire">
+              <path d="M162 88 H194"/><path d="M346 88 H378"/><path d="M530 88 H562"/><path d="M714 88 H746"/>
+            </g>
+            <text class="t3 mono" x="454" y="170" text-anchor="middle" font-size="11">the LLM only chooses the service · phone numbers always come from the database</text>
+          </svg>
+        </div>
+        <figcaption>One request, about one second end to end. The AI never writes contact details, so it can't invent a phone number.</figcaption>
+      </figure>
+
+      <div class="proj-body">
+        <div>
+          <h4>The problem</h4>
+          <p>Caritas in Lower Franconia is not one office. It is <strong>33 services</strong> and <strong>115 local offices</strong> across 9 districts, run by Caritas and partner organisations. Someone with debts, an addiction in the family or an unplanned pregnancy has to work out which service fits and who is responsible for their town. The hackathon challenge from Caritas Würzburg: answer <em>“I need help. Which service can support me, and why?”</em> by voice, in plain language.</p>
+          <h4>What it does</h4>
+          <ul>
+            <li><strong>Understands everyday speech</strong> in German and English, and asks at most two short questions when a request is vague.</li>
+            <li><strong>Answers follow-ups</strong> like “Do they judge me there?” or “Is it free?”.</li>
+            <li><strong>Crisis first:</strong> suicide or violence triggers emergency numbers before any AI runs.</li>
+            <li><strong>Knows every district</strong>, including villages and other alphabets (“Швайнфурт” → Schweinfurt).</li>
+          </ul>
+        </div>
+        <div>
+          <h4>The data</h4>
+          <p>Caritas has no API, so we scraped all <strong>49 “Hilfe &amp; Beratung” pages</strong>, removed 16 overview and staff pages, and turned the rest into 115 office records with address, phone, e-mail and website. Gaps were filled only from real sources, and every filled value is flagged. On top we wrote <strong>32 plain-language service cards</strong> that tell the model how people actually describe their problems.</p>
+          <h4>What broke, and how we fixed it</h4>
+          <ul>
+            <li><strong>Whisper misheard German</strong> → switched to the browser's speech recognition.</li>
+            <li><strong>A local 3B model got 75%</strong> → gpt-oss-120b on Groq's free tier reached 95%, with a backup key and an offline model as fallback.</li>
+            <li><strong>The online voice took up to 20 s</strong> → streamed audio plus an instant offline Piper voice.</li>
+          </ul>
+          <h4>Stack</h4>
+          <div class="tags"><span class="chip">gpt-oss-120b · Groq</span><span class="chip">Python</span><span class="chip">React · Vite</span><span class="chip">Web Speech API</span><span class="chip">edge-tts · Piper</span><span class="chip">Ollama</span></div>
+        </div>
+      </div>
+    </article>
+    <nav class="pager"><a href="project-car.html"><span>← Previous</span><b>Obstacle-Avoidance Car</b></a><a href="projects.html"><span>Back →</span><b>All projects</b></a></nav>
+  </div>
+</section>
+</main>
+
+<footer id="contact">
+  <div class="container">
+    <div class="foot-top">
+      <div>
+        <h2>Let's build something.</h2>
+        <p>Open to working-student roles, internships and thesis projects in ML, computer vision and robotics.</p>
+      </div>
+      <div class="btn-row">
+        <a class="btn primary" href="mailto:adigateway@gmail.com">adigateway@gmail.com</a>
+        <a class="btn" href="https://www.linkedin.com/in/aditya-srivatsa-adiraju-377916280/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="https://github.com/Adigateway" target="_blank" rel="noopener">GitHub</a>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© <span id="year"></span> Adiraju Aditya Srivatsa</span>
+      <span>Schweinfurt, Germany</span>
+    </div>
+  </div>
+</footer>
+
+
+<script src="js/i18n-de.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
