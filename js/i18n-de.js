@@ -554,12 +554,12 @@ window.I18N_DE = {
  "Flask logo": "Flask-Logo",
  "Nginx logo": "Nginx-Logo",
  "MS Office logo": "MS Office-Logo",
- "Seven projects across industrial ML, computer vision, sensor fusion, classical image processing, quantitative ML and conversational AI. Each page explains how the code works, with live demos you can try in the browser.": "Sieben Projekte aus industriellem ML, Computer Vision, Sensorfusion, klassischer Bildverarbeitung, quantitativem ML und Conversational AI. Jede Seite erklärt, wie der Code funktioniert, mit Live-Demos zum Ausprobieren im Browser.",
+ "Seven projects across industrial ML, computer vision, sensor fusion, classical image processing, quantitative ML and voice assistants. Each page explains how the code works, with live demos you can try in the browser.": "Sieben Projekte aus industriellem ML, Computer Vision, Sensorfusion, klassischer Bildverarbeitung, quantitativem ML und Sprachassistenten. Jede Seite erklärt, wie der Code funktioniert, mit Live-Demos zum Ausprobieren im Browser.",
  "A voice assistant for Caritas Würzburg that finds the right service and local office in about a second. Hackathon project, 95% routing accuracy, picked over the competing team.": "Ein Sprachassistent für die Caritas Würzburg, der in etwa einer Sekunde das passende Angebot und die zuständige Beratungsstelle findet. Hackathon-Projekt, 95 % Trefferquote, von der Jury dem Konkurrenzteam vorgezogen.",
  "Speech": "Sprache",
  "Web scraping": "Web-Scraping",
  "Caritas logo": "Caritas-Logo",
- "07 / Conversational AI · Hackathon": "07 / Conversational AI · Hackathon",
+ "07 / Voice Assistant · Hackathon": "07 / Sprachassistent · Hackathon",
  "A voice assistant for <strong>Caritas Würzburg</strong>. You describe your problem in your own words, and it tells you which of 33 Caritas services fits, why, and which of 115 local offices to call, out loud and in about a second.": "Ein Sprachassistent für die <strong>Caritas Würzburg</strong>. Man beschreibt sein Problem in eigenen Worten, und er sagt, welches von 33 Caritas-Angeboten passt, warum, und welche der 115 Beratungsstellen man anrufen kann – laut vorgelesen und in etwa einer Sekunde.",
  "View on GitHub": "Auf GitHub ansehen",
  "correct service in 20 test situations": "richtiges Angebot in 20 Testsituationen",
@@ -598,5 +598,9 @@ window.I18N_DE = {
  "<strong>The online voice took up to 20 s</strong> → streamed audio plus an instant offline Piper voice.": "<strong>Die Online-Stimme brauchte bis zu 20 s</strong> → gestreamtes Audio plus eine sofortige Offline-Stimme (Piper).",
  "Pipeline: listen, safety check, understand, look up, answer": "Ablauf: zuhören, Sicherheitscheck, verstehen, nachschlagen, antworten",
  "CaritAssist · Aditya Srivatsa": "CaritAssist · Aditya Srivatsa",
- "A voice assistant that finds the right Caritas service and local office for people in Lower Franconia. Built at a hackathon for Caritas Würzburg.": "Ein Sprachassistent, der für Menschen in Unterfranken das passende Caritas-Angebot und die zuständige Beratungsstelle findet. Entstanden bei einem Hackathon für die Caritas Würzburg."
+ "A voice assistant that finds the right Caritas service and local office for people in Lower Franconia. Built at a hackathon for Caritas Würzburg.": "Ein Sprachassistent, der für Menschen in Unterfranken das passende Caritas-Angebot und die zuständige Beratungsstelle findet. Entstanden bei einem Hackathon für die Caritas Würzburg.",
+ "The CaritAssist web app: a large microphone button on the left, and on the right the conversation with a recommended debt-counselling service in Schweinfurt": "Die CaritAssist-Web-App: links ein großer Mikrofon-Button, rechts das Gespräch mit einer empfohlenen Schuldnerberatung in Schweinfurt",
+ "The app in action: one spoken sentence, and CaritAssist answers with the right service, the reason, and the responsible office in Schweinfurt.": "Die App im Einsatz: ein gesprochener Satz, und CaritAssist antwortet mit dem passenden Angebot, der Begründung und der zuständigen Stelle in Schweinfurt.",
+ "Our team of five working around a table with laptops during the hackathon": "Unser fünfköpfiges Team am Tisch mit Laptops während des Hackathons",
+ "Our team of five during the hackathon: two on the frontend, two on the backend and AI, one on voice and the pitch.": "Unser fünfköpfiges Team beim Hackathon: zwei am Frontend, zwei an Backend und KI, eine Person an Stimme und Pitch."
 };
